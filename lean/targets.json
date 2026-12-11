@@ -24,6 +24,30 @@
           "value": "本题考察每个大于二维的有限维量子系统中，四个测量层是否各自存在两个层内的测量对，其混合落到该层之外。"
         }
       },
+      "review": {
+        "boundary_cases": "Two dimensions are covered by Proposition Seven. Empty outcome sets are excluded. A mixing weight of zero or one gives an endpoint and cannot witness nonconvexity. One-outcome POVMs are allowed by the definition.",
+        "correspondence": {
+          "conclusion": "For every dimension in scope, each of the four layers has a pair of layer members whose effectwise mixture falls outside that same layer. The four assertions can use different witnesses.",
+          "correspondence": "Finite outcome sets are represented by finite index types and effects by complex matrices. The Kraus equations implement complete positivity and trace preservation, and the trace identities compare precisely the marginal or instrument statistics in the paper.",
+          "definitions": "Section Two defines finite outcome measurement pairs, broadcasting channels, and instruments. Definitions Three through Six characterize full and one-side broadcasting and the two nondisturbance layers by their outcome statistics.",
+          "hypotheses": "The dimension is a natural number strictly above two. In each layer the two endpoint pairs have common nonempty finite outcome sets and are POVMs on the same complex Hilbert space. The shared mixing weight is real and strictly between zero and one.",
+          "reviewer": "site-review-psZW1YID51WSG-69Sr4OTDr_lkLH0Zp8BTb7U-rchsc",
+          "scope": "The target is the higher-dimensional extension of the general nonconvexity assertion. The paper supplies the qubit case, and Section Four also restates the two nondisturbance questions explicitly.",
+          "source_statement": "Section Four, page nine of the fourth arXiv version asks whether Proposition Seven extends to dimensions greater than two. The third conclusion item explicitly asks about the nondisturbing and mutually nondisturbing layers."
+        },
+        "dependencies": "The target imports Mathlib for finite sums, complex matrices, positivity, trace and Kronecker products. The paper supplies the four definitions and the separate qubit result. The frozen target states the higher-dimensional obligations directly.",
+        "domains": "The operators are square complex matrices on the finite-dimensional input space. The broadcasting output has two copies of the input space, and instrument branches map input operators back to operators on that space.",
+        "evidence": {
+          "audit_sha256": "b585e7eaad31c0ef8a746e7777c6992ab1f70bd84ce15d327eb94c575f43e426",
+          "owner_pull_request": 1,
+          "proposal_sha256": "cde527b98bf565ff081cdcc55df9777973d1e7de7bda99eb8ac98124c85e5737"
+        },
+        "nonvacuity": "All dimensions under consideration admit density matrices and normalized finite POVMs. The layer-specific witnesses must have positive outcome cardinalities and interior weights, and convex mixing keeps the mixed pair in the ambient space of POVM pairs.",
+        "preparer": "site-publication-70b58e117e0df4c0c8845d9c760fcc2775342f79",
+        "reviewer": "site-review-psZW1YID51WSG-69Sr4OTDr_lkLH0Zp8BTb7U-rchsc",
+        "source_sha256": "8425d717c427f715351dc733ebcfbe8cecae12051176f59451901063910461f4",
+        "target_digest": "c68e78d2f7f70fb9e211c479da5d5e1e43eff33613e91fd2138ca3e7a4d30068"
+      },
       "source": {
         "authors": [
           "Arindam Mitra"
@@ -34,7 +58,7 @@
         "revision": "70b58e117e0df4c0c8845d9c760fcc2775342f79",
         "sha256": "8425d717c427f715351dc733ebcfbe8cecae12051176f59451901063910461f4"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "c68e78d2f7f70fb9e211c479da5d5e1e43eff33613e91fd2138ca3e7a4d30068"
     }
   }
