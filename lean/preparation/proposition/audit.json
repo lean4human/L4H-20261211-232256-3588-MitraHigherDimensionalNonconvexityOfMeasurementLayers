@@ -1,0 +1,121 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Dimensions zero, one and two lie outside the implication antecedent.",
+      "clause": "dimension-and-outcomes",
+      "conclusion": "All four assertions are imposed for each admissible dimension.",
+      "definitions": "The matrix indices represent the chosen basis of the complex input space and the product basis of its twofold tensor product.",
+      "dependencies": "Section Two, subsection A fixes the input space and ambient product of observables with finite outcome sets.",
+      "hypotheses": "The endpoint measurements are finite families on that same input space, with outcome cardinalities chosen inside each layer assertion.",
+      "nonvacuity": "The antecedent holds already in dimension three and does not constrain either outcome cardinality to a predetermined value.",
+      "quantifiers": "Every natural dimension strictly above two is covered by the outer universal binder.",
+      "scope_and_credit": "Arindam Mitra asks about dimensions greater than two on page nine of the fourth arXiv version.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Trivial POVMs are permitted. The normalization condition forces the unique effect of a one-outcome POVM to be the identity.",
+      "clause": "povms-and-density-matrices",
+      "conclusion": "The two outcome families describe measurements on the same finite-dimensional complex Hilbert space.",
+      "definitions": "The summation condition gives identity normalization for a POVM, and the density condition combines positive semidefiniteness with trace one.",
+      "dependencies": "The target uses the finite-dimensional density-matrix and POVM conventions underlying Section Two, subsections A and B.",
+      "hypotheses": "The endpoint checks require four normalized POVMs. The target applies the statistical conditions only to matrices satisfying the density predicate.",
+      "nonvacuity": "The identity divided by the positive dimension gives a density matrix, and a single identity effect gives a valid POVM.",
+      "quantifiers": "Every effect of each endpoint POVM must be positive semidefinite, and the trace tests range over every density matrix.",
+      "scope_and_credit": "The operator and state conventions are the finite-dimensional setting in which Mitra states the question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero-term Kraus family cannot satisfy trace-preserving normalization on the positive-dimensional input space.",
+      "clause": "broadcast-channel",
+      "conclusion": "The channel witness is a completely positive trace-preserving map from the input to two copies of that system.",
+      "definitions": "Each Kraus matrix maps an input vector into the two-copy output space. The sum of its adjoint times itself over the family is the input identity.",
+      "dependencies": "Definition One specifies the two output factors. Section Two, subsection B supplies the channel condition.",
+      "hypotheses": "The displayed Kraus representation makes the operation completely positive, and the normalization makes it trace preserving.",
+      "nonvacuity": "Finite-dimensional channels admit a finite Kraus representation, which realizes the paper's entire channel class.",
+      "quantifiers": "A finite family of Kraus matrices specifies one channel on all input operators.",
+      "scope_and_credit": "Mitra uses the two-copy broadcasting channel definition from the work of Teiko Heinosaari.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The equality of the three traces is expressed by equating each output trace to the same input trace.",
+      "clause": "full-broadcasting",
+      "conclusion": "The pair lies in the broadcastable layer exactly when the same channel broadcasts both measurements to both marginal systems.",
+      "definitions": "The left and right tests pair an effect tensored with the identity on the other factor against the output state.",
+      "dependencies": "Definition Three and Equation Five give the marginal equations and the requirement that the channel broadcast both observables.",
+      "hypotheses": "For each effect from either measurement, both marginal trace equations are required on every density matrix.",
+      "nonvacuity": "An identity effect satisfies both trace tests for any trace-preserving channel, while general effects impose additional conditions.",
+      "quantifiers": "One channel is chosen before quantifying over every state and every outcome of either POVM.",
+      "scope_and_credit": "Mitra incorporates Heinosaari's measurement broadcasting convention and asks about the convexity of the resulting layer.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The two outcome sets may have different cardinalities, and the tensor factors retain their ordered measurement assignments.",
+      "clause": "one-side-broadcasting",
+      "conclusion": "Membership requires the left marginal to preserve the first measurement and the right marginal to preserve the second measurement.",
+      "definitions": "The first measurement is tested on the first output factor and the second measurement on the second output factor.",
+      "dependencies": "Definition Four and Equations Six and Seven specify the two marginal trace equalities.",
+      "hypotheses": "The witness obeys the same complete positivity, trace preservation and input-output dimensions as in full broadcasting.",
+      "nonvacuity": "The channel is uniform over both measurements and outcomes, giving a joint condition on the entire measurement pair.",
+      "quantifiers": "A single channel must work for all input states and all outcomes of both measurements.",
+      "scope_and_credit": "The higher-dimensional question about the one-side broadcastable layer is part of Mitra's extension of Proposition Seven.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Different branches may require different Kraus lengths, which can be padded to a common finite length with zero operators.",
+      "clause": "instrument-and-direction",
+      "conclusion": "The two trace conditions together express that the first measurement can be performed without disturbing the second.",
+      "definitions": "A completely positive branch is indexed by each outcome. The sum of all branches is trace preserving by the aggregate Kraus identity.",
+      "dependencies": "Section Two, subsection C and Definition Five give the instrument and the two conditions in Equations Eight and Nine.",
+      "hypotheses": "The trace of each branch gives the probability of the first measurement outcome, and the unconditioned output is used for the second measurement.",
+      "nonvacuity": "The branch statistics realize the specified measurement, and the total channel must preserve the complete distribution of the other measurement.",
+      "quantifiers": "One instrument implements the first measurement on every state, and its total channel preserves every outcome probability of the second measurement.",
+      "scope_and_credit": "Mitra uses the established instrument-based definition of directional nondisturbance in the four-layer question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "When the two POVMs differ in outcome cardinality, the swap also exchanges the two outcome index types.",
+      "clause": "mutual-nondisturbance",
+      "conclusion": "The conjunction of the directional predicates defines membership in the mutually nondisturbing layer.",
+      "definitions": "Swapping both POVMs and their outcome index types yields the reverse directional condition.",
+      "dependencies": "Definition Six gives mutual nondisturbance as both directions of the instrument condition in Definition Five.",
+      "hypotheses": "The same ordered pair is tested in the two directions. The instruments may be chosen independently.",
+      "nonvacuity": "The conjunction requires both sets of trace conditions to be met for the respective instruments.",
+      "quantifiers": "Both directions are required, with an existential instrument inside each directional predicate.",
+      "scope_and_credit": "Mitra explicitly repeats the mutually nondisturbing subquestion in the third conclusion item on page nine.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Pairs admitting both directions satisfy the inclusive disjunction and belong to both nondisturbance layers.",
+      "clause": "nondisturbance",
+      "conclusion": "A pair belongs to the nondisturbing layer when one or both directions are possible.",
+      "definitions": "The disjunction uses the original and swapped directional definitions with their matching outcome sets.",
+      "dependencies": "Definition Five applies the two-direction disjunction to the instrument conditions in Equations Eight and Nine.",
+      "hypotheses": "Both directions use the same underlying pair of measurements, on the common finite-dimensional input space.",
+      "nonvacuity": "A mixture falls outside this layer only if neither directional instrument condition can be satisfied.",
+      "quantifiers": "At least one of the two instrument witnesses must exist, with each directional witness valid for all states.",
+      "scope_and_credit": "Mitra explicitly repeats the nondisturbing subquestion in the third conclusion item on page nine.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Weights zero and one give endpoints. For every admissible weight, positivity and normalization of effects are preserved by the mixture.",
+      "clause": "four-layer-nonconvexity",
+      "conclusion": "Each conjunct requires the resulting mixture to lie outside the very layer containing its two endpoints.",
+      "definitions": "Both coordinates use the same real weight with its complex scalar embedding, and each effect is mixed with the corresponding effect at the other endpoint.",
+      "dependencies": "Section Two, subsection A defines the effectwise mixture. Proposition Seven gives the qubit case with four and two outcomes and the same construction for all four layers.",
+      "hypotheses": "All four endpoint POVMs are normalized, the two pairs share the outcome sets and the selected layer, and the weight is strictly between zero and one.",
+      "nonvacuity": "Actual layer members at both endpoints and failure of that layer for the mixture are jointly required.",
+      "quantifiers": "For each admissible dimension the four conjuncts choose their own two finite outcome counts, two endpoint pairs and interior real weight.",
+      "scope_and_credit": "Section Four asks for the higher-dimensional extension. Its third item repeats the two nondisturbance components of the four-layer assertion.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "cde527b98bf565ff081cdcc55df9777973d1e7de7bda99eb8ac98124c85e5737",
+  "repository": "lean4human/L4H-20261211-232256-3588-MitraHigherDimensionalNonconvexityOfMeasurementLayers",
+  "reviewer_operation": "site-review-psZW1YID51WSG-69Sr4OTDr_lkLH0Zp8BTb7U-rchsc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Mitra asks on page nine whether Proposition Seven extends beyond dimension two and explicitly repeats the two nondisturbance questions. The clauses account for the ambient outcome sets and dimension, density matrices and POVMs, the broadcasting channel and both marginal tests, implementing instruments and both directional predicates, and the four independent mixture obligations. Proposition Seven establishes the two-dimensional case with a selected outcome configuration. The fixed target expresses the question for every larger finite dimension with existential outcome configurations and common weights within each witness.",
+  "source_digest": "8425d717c427f715351dc733ebcfbe8cecae12051176f59451901063910461f4",
+  "target_id": "proposition"
+}
