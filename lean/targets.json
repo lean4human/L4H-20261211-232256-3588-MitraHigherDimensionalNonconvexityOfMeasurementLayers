@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-232256-3588-MitraHigherDimensionalNonconvexityOfMeasurementLayers",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For each finite dimension $d>2$, let $H_d=\\mathbb C^d$. For fixed finite nonempty outcome sets $X,Y$, consider the ordered pairs $(A,B)$ of POVMs on $H_d$, with outcomes $X$ for $A$ and $Y$ for $B$. The four layers consist of the broadcastable, one-side broadcastable, mutually nondisturbing, and nondisturbing pairs.\n\nFor every such $d$ and each of the four layers, do there exist outcome sets $X,Y$, two pairs $(A_1,B_1)$ and $(A_2,B_2)$ in that layer with these same outcome sets, and a real $t$ with $0<t<1$, for which the pair\n$$\n\\bigl(tA_1+(1-t)A_2,\\ tB_1+(1-t)B_2\\bigr)\n$$\nlies outside that layer? The combination uses the same $t$ in both coordinates and is taken effect by effect.",
+          "title": "Nonconvexity of four layers of quantum measurement pairs in higher dimensions",
+          "value": "This asks whether two pairs from any one of the four measurement layers can have a mixture outside that layer in every finite dimension above two."
+        },
+        "zh": {
+          "statement": "对每个有限维数 $d>2$，令 $H_d=\\mathbb C^d$。固定有限非空的结果集 $X,Y$，考虑 $H_d$ 上的有序 POVM 对 $(A,B)$，其中 $A$ 的结果集为 $X$，$B$ 的结果集为 $Y$。四个层分别由可广播对、单侧可广播对、相互无扰动对和无扰动对组成。\n\n对每个这样的 $d$ 和四个层中的每一层，是否存在结果集 $X,Y$、该层中具有这两个相同结果集的两对测量 $(A_1,B_1)$ 与 $(A_2,B_2)$，以及满足 $0<t<1$ 的实数 $t$，使得\n$$\n\\bigl(tA_1+(1-t)A_2,\\ tB_1+(1-t)B_2\\bigr)\n$$\n落在该层之外？两个坐标使用同一个 $t$，并逐效应作凸组合。",
+          "title": "高维量子测量对的四个经典性层是否非凸",
+          "value": "本题考察每个大于二维的有限维量子系统中，四个测量层是否各自存在两个层内的测量对，其混合落到该层之外。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Arindam Mitra"
+        ],
+        "locator": "Section Four, page nine, first paragraph in the right column and the third point in the Conclusions. Proposition Seven in Section Three, subsection B, page seven, gives the qubit case. Definitions One and Three through Six on pages two and three specify the four layers.",
+        "path": "README.md",
+        "prior_credit": "Arindam Mitra posed the higher-dimensional question and exhibited the two-dimensional nonconvexity witnesses in Proposition Seven. Mitra credits Teiko Heinosaari for defining the layers and characterizing nontrivial qubit pairs.",
+        "revision": "70b58e117e0df4c0c8845d9c760fcc2775342f79",
+        "sha256": "8425d717c427f715351dc733ebcfbe8cecae12051176f59451901063910461f4"
+      },
+      "state": "preparing",
+      "target_digest": "c68e78d2f7f70fb9e211c479da5d5e1e43eff33613e91fd2138ca3e7a4d30068"
+    }
+  }
 }
